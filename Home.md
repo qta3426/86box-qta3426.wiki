@@ -44,6 +44,7 @@
 CPU: Intel Pentium MMX 166MHz<br>
 M/B: AOpen AX59 Pro<br>
 RAM: 128MB<br>
+FDD: A 3.5inch 1.44MB, B 5.25inch 1.2MB<br>
 VGA: 3dfx Voodoo 3 3000 AGP<br>
 HDD: 4GB<br>
 SOUND: Creative Sound Blaster AWE64<br>
