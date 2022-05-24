@@ -50,3 +50,13 @@ HDD: 4GB<br>
 SOUND: Creative Sound Blaster AWE64<br>
 OS: Microsoft Windows 95 OSR 2.5 Korean Full<br>
 ![20220524-231812-17017](https://user-images.githubusercontent.com/58142826/170062748-57d2f591-c626-42a7-bf49-2ae5a2e438e2.png)
+* ### MS-DOS
+CPU: Intel 486DX2-66<br>
+Machine: Samsung SPC-7700P-LW<br>
+RAM: 16MB<br>
+FDD: A 3.5inch 1.44MB, B 5.25inch 1.2MB<br>
+VGA: Tseng Labs ET4000AX<br>
+HDD: 324MB<br>
+SOUND: Creative Sound Blaster 16<br>
+OS: Microsoft MS-DOS 6.22 English<br>
+![20220525-001627-246246](https://user-images.githubusercontent.com/58142826/170072132-a177df18-25b1-44ac-859e-ed6a0f0e753f.png)
