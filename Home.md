@@ -22,7 +22,7 @@
 [440BX](https://en.wikipedia.org/wiki/Intel_440BX)의 에뮬레이션이 가능함에 따라 [ACPI](https://ko.wikipedia.org/wiki/ACPI)를 필요로 하는 [Windows 7](https://ko.wikipedia.org/wiki/%EC%9C%88%EB%8F%84%EC%9A%B0_7) 설치가 가능하다.
 
 ## 단점
-소프트웨어로 에뮬레이션하다보니 설치하는 OS와 그 밑에 설치하는 소프트웨어에 따라 퍼포먼스 하락이 심하고, 그마나 퍼포먼스가 잘 나오는 프로세서는 Pentium MMX 166MHz 정도라는 것이다. 이 외에도 완벽한 하드웨어 에뮬레이션이 아니라 실제로 [파이프라인 버스트 캐시](https://en.wikipedia.org/wiki/Pipeline_burst_cache)가 메인보드에 내장되어 있다 하더라도 에뮬레이터에서는 캐시가 없는 것으로 나온다. 처음부터 캐시가 있다고 BIOS와 PCB에 설계된 메인보드라면(메인보드에 따라 캐시가 납땜 되어 있는 경우와 슬롯에 장착해야하는 경우가 있음) 제대로 나오지만 사실 이 캐시도 제대로 동작하는지는 전혀 알 수 없다.
+소프트웨어로 에뮬레이션하다보니 설치하는 OS와 그 밑에 설치하는 소프트웨어에 따라 퍼포먼스 하락이 심하고, 그마나 퍼포먼스가 잘 나오는 프로세서는 2014년에 출시 된 [Intel](https://ko.wikipedia.org/wiki/%EC%9D%B8%ED%85%94)의 [하스웰](https://ko.wikipedia.org/wiki/%ED%95%98%EC%8A%A4%EC%9B%B0_(%EB%A7%88%EC%9D%B4%ED%81%AC%EB%A1%9C%EC%95%84%ED%82%A4%ED%85%8D%EC%B2%98))과 2017년에 출시 된 [AMD](https://ko.wikipedia.org/wiki/%EC%96%B4%EB%93%9C%EB%B0%B4%EC%8A%A4%ED%8A%B8_%EB%A7%88%EC%9D%B4%ED%81%AC%EB%A1%9C_%EB%94%94%EB%B0%94%EC%9D%B4%EC%8B%9C%EC%8A%A4)의 [라이젠](https://ko.wikipedia.org/wiki/%EB%9D%BC%EC%9D%B4%EC%A0%A0) 이후의 데스크탑 기준 Pentium MMX 166MHz 정도라는 것이다. 이 외에도 완벽한 하드웨어 에뮬레이션이 아니라서 실제로 [파이프라인 버스트 캐시](https://en.wikipedia.org/wiki/Pipeline_burst_cache)가 메인보드에 내장되어 있다 하더라도 에뮬레이터에서는 캐시가 없는 것으로 나온다. 처음부터 캐시가 있다고 BIOS와 PCB에 설계된 메인보드라면(메인보드에 따라 캐시가 납땜 되어 있는 경우와 슬롯에 장착해야하는 경우가 있음) 제대로 나오지만 사실 이 캐시도 제대로 동작하는지는 전혀 알 수 없다.
 
 ## 지원 OS
 * [IBM PC-DOS](https://ko.wikipedia.org/wiki/PC-DOS) 및 [MS-DOS](https://ko.wikipedia.org/wiki/MS-DOS)와 그 호환 DOS
@@ -31,13 +31,37 @@
 * [OS/2](https://ko.wikipedia.org/wiki/OS/2) 등
 
 ## 지원 CPU
-* 8086/8088, 80286, 80386, 80486, [Pentium](https://ko.wikipedia.org/wiki/%ED%8E%9C%ED%8B%B0%EC%97%84#P5,_P54,_P54C)(P5, P54, P54C), Pentium MMX(P55C), [Pentium Pro](https://ko.wikipedia.org/wiki/%ED%8E%9C%ED%8B%B0%EC%97%84_%ED%94%84%EB%A1%9C), [Pentium 2](https://ko.wikipedia.org/wiki/%ED%8E%9C%ED%8B%B0%EC%97%84_II), [Celeron](https://ko.wikipedia.org/wiki/%EC%85%80%EB%9F%AC%EB%A1%A0#%ED%8E%9C%ED%8B%B0%EC%97%84_II_%EA%B3%84%EC%97%B4_%EC%85%80%EB%9F%AC%EB%A1%A0)
+* [8086](https://ko.wikipedia.org/wiki/%EC%9D%B8%ED%85%94_8086)/[8088](https://ko.wikipedia.org/wiki/%EC%9D%B8%ED%85%94_8088)
+* [80286](https://ko.wikipedia.org/wiki/%EC%9D%B8%ED%85%94_80286)
+* [80386](https://ko.wikipedia.org/wiki/%EC%9D%B8%ED%85%94_80386)
+* [80486](https://ko.wikipedia.org/wiki/%EC%9D%B8%ED%85%94_80486)
+* [Pentium(P5, P54, P54C)](https://ko.wikipedia.org/wiki/%ED%8E%9C%ED%8B%B0%EC%97%84#P5,_P54,_P54C)
+* [Pentium MMX(P55C)](https://ko.wikipedia.org/wiki/%ED%8E%9C%ED%8B%B0%EC%97%84#P55C)
+* [Pentium Pro](https://ko.wikipedia.org/wiki/%ED%8E%9C%ED%8B%B0%EC%97%84_%ED%94%84%EB%A1%9C)
+* [Pentium 2](https://ko.wikipedia.org/wiki/%ED%8E%9C%ED%8B%B0%EC%97%84_II)
+* [Celeron](https://ko.wikipedia.org/wiki/%EC%85%80%EB%9F%AC%EB%A1%A0#%ED%8E%9C%ED%8B%B0%EC%97%84_II_%EA%B3%84%EC%97%B4_%EC%85%80%EB%9F%AC%EB%A1%A0)
+* 위 CPU의 호환 CPU 와 FPU
 
 ## 지원 그래픽 카드
-* Trident, Cirrus Logic, Tseng, 3dfx Voodoo, S3, [CGA](https://ko.wikipedia.org/wiki/%EC%BB%AC%EB%9F%AC_%EA%B7%B8%EB%9E%98%ED%94%BD%EC%8A%A4_%EC%96%B4%EB%8C%91%ED%84%B0), [MDA](https://ko.wikipedia.org/wiki/%EB%AA%A8%EB%85%B8%ED%81%AC%EB%A1%AC_%EB%94%94%EC%8A%A4%ED%94%8C%EB%A0%88%EC%9D%B4_%EC%96%B4%EB%8C%91%ED%84%B0), [EGA](https://ko.wikipedia.org/wiki/%EA%B0%95%ED%99%94_%EA%B7%B8%EB%9E%98%ED%94%BD_%EC%96%B4%EB%8C%91%ED%84%B0), [Hercules](https://ko.wikipedia.org/wiki/%ED%97%88%ED%81%98%EB%A0%88%EC%8A%A4_%EA%B7%B8%EB%9E%98%ED%94%BD_%EC%B9%B4%EB%93%9C?tableofcontents=1) 등
+* [Trident](https://ko.wikipedia.org/wiki/%ED%8A%B8%EB%9D%BC%EC%9D%B4%EB%8D%98%ED%8A%B8_%EB%A7%88%EC%9D%B4%ED%81%AC%EB%A1%9C%EC%8B%9C%EC%8A%A4%ED%85%9C%EC%8A%A4)
+* [Cirrus Logic](https://ko.wikipedia.org/wiki/%EC%8B%9C%EB%9F%AC%EC%8A%A4_%EB%A1%9C%EC%A7%81)
+* [Tseng Labs](https://ko.wikipedia.org/wiki/Tseng_Labs)
+* [3dfx Voodoo](https://ko.wikipedia.org/wiki/3dfx)
+* [S3 Graphics](https://ko.wikipedia.org/wiki/S3_%EA%B7%B8%EB%9E%98%ED%94%BD%EC%8A%A4)
+* [CGA](https://ko.wikipedia.org/wiki/%EC%BB%AC%EB%9F%AC_%EA%B7%B8%EB%9E%98%ED%94%BD%EC%8A%A4_%EC%96%B4%EB%8C%91%ED%84%B0)
+* [MDA](https://ko.wikipedia.org/wiki/%EB%AA%A8%EB%85%B8%ED%81%AC%EB%A1%AC_%EB%94%94%EC%8A%A4%ED%94%8C%EB%A0%88%EC%9D%B4_%EC%96%B4%EB%8C%91%ED%84%B0)
+* [EGA](https://ko.wikipedia.org/wiki/%EA%B0%95%ED%99%94_%EA%B7%B8%EB%9E%98%ED%94%BD_%EC%96%B4%EB%8C%91%ED%84%B0)
+* [Hercules](https://ko.wikipedia.org/wiki/%ED%97%88%ED%81%98%EB%A0%88%EC%8A%A4_%EA%B7%B8%EB%9E%98%ED%94%BD_%EC%B9%B4%EB%93%9C) 등
 
 ## 지원 사운드 카드
-* [Sound Blaster 16](https://ko.wikipedia.org/wiki/%EC%82%AC%EC%9A%B4%EB%93%9C_%EB%B8%94%EB%9D%BC%EC%8A%A4%ED%84%B0_16), [Pro](https://ko.wikipedia.org/wiki/%EC%82%AC%EC%9A%B4%EB%93%9C_%EB%B8%94%EB%9D%BC%EC%8A%A4%ED%84%B0#%EC%82%AC%EC%9A%B4%EB%93%9C_%EB%B8%94%EB%9D%BC%EC%8A%A4%ED%84%B0_%ED%94%84%EB%A1%9C), [AWE32](https://ko.wikipedia.org/wiki/%EC%82%AC%EC%9A%B4%EB%93%9C_%EB%B8%94%EB%9D%BC%EC%8A%A4%ED%84%B0_AWE32), [AWE64](https://ko.wikipedia.org/wiki/%EC%82%AC%EC%9A%B4%EB%93%9C_%EB%B8%94%EB%9D%BC%EC%8A%A4%ED%84%B0_AWE64), [Adlib](https://ko.wikipedia.org/wiki/%EC%95%A0%EB%93%9C%EB%A6%BD_(%EA%B8%B0%EC%97%85)), Crystal, Ensoniq, C-Media 등
+* [Sound Blaster 16](https://ko.wikipedia.org/wiki/%EC%82%AC%EC%9A%B4%EB%93%9C_%EB%B8%94%EB%9D%BC%EC%8A%A4%ED%84%B0_16)
+* [Sound Blaster Pro](https://ko.wikipedia.org/wiki/%EC%82%AC%EC%9A%B4%EB%93%9C_%EB%B8%94%EB%9D%BC%EC%8A%A4%ED%84%B0#%EC%82%AC%EC%9A%B4%EB%93%9C_%EB%B8%94%EB%9D%BC%EC%8A%A4%ED%84%B0_%ED%94%84%EB%A1%9C)
+* [Sound Blaster AWE32](https://ko.wikipedia.org/wiki/%EC%82%AC%EC%9A%B4%EB%93%9C_%EB%B8%94%EB%9D%BC%EC%8A%A4%ED%84%B0_AWE32)
+* [Sound Blaster AWE64](https://ko.wikipedia.org/wiki/%EC%82%AC%EC%9A%B4%EB%93%9C_%EB%B8%94%EB%9D%BC%EC%8A%A4%ED%84%B0_AWE64)
+* [Adlib](https://ko.wikipedia.org/wiki/%EC%95%A0%EB%93%9C%EB%A6%BD_(%EA%B8%B0%EC%97%85))
+* Crystal
+* [Ensoniq Audio](https://ko.wikipedia.org/wiki/%EC%97%94%EC%86%8C%EB%8B%89_%EC%98%A4%EB%94%94%EC%98%A4PCI)
+* [C-Media](https://ko.wikipedia.org/wiki/C-Media) 등
 
 ## 사전 설치된 환경
 * ### Windows 95
